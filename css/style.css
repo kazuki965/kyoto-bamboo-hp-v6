@@ -3,7 +3,7 @@
    設計思想: 和の余白 + 大判フォトジャーナリズム
    - 4隅キャプション付きのフルスクリーンヒーロー
    - 左右交互の大判フォト + 静かな本文（Chapter構造）
-   - フルスクリーンオーバーレイメニュー
+   - ヘッダー常時表示ナビ（デスクトップ横並び＋赤下線ホバー／モバイル ドロップダウン）
    - 大胆な見出しサイズ + 圧倒的な余白
    ============================================================ */
 
@@ -34,7 +34,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 * { margin: 0; padding: 0; }
-html { scroll-behavior: smooth; font-size: 16px; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; font-size: 16px; -webkit-text-size-adjust: 100%; }
 body {
     font-family: var(--f-jp-sans);
     color: var(--c-ink);
@@ -69,28 +69,32 @@ sub { font-size: 0.7em; }
 }
 
 /* ============================================================
-   HEADER
+   HEADER — 常時表示ナビ
+   デスクトップ: ロゴ左 + 6項目横並び（ホバーで日本赤の下線）
+   モバイル(≤960px): ハンバーガー → 白背景ドロップダウン
    ============================================================ */
 .header {
     position: fixed;
     top: 0; left: 0; right: 0;
     z-index: 100;
-    pointer-events: none;
+    background: rgba(250, 248, 242, 0.94);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--c-line-soft);
 }
 .header__inner {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 1.8rem var(--pad-x);
-    pointer-events: auto;
-    mix-blend-mode: difference;
-    color: var(--c-white);
+    gap: clamp(1.5rem, 3vw, 3rem);
+    padding: 1.1rem var(--pad-x);
 }
 .header__logo {
     display: flex;
     align-items: center;
     gap: 0.7rem;
-    color: inherit;
+    color: var(--c-ink);
+    flex-shrink: 0;
 }
 .header__logo-mark {
     font-family: var(--f-jp-serif);
@@ -98,7 +102,6 @@ sub { font-size: 0.7em; }
     font-weight: 600;
     line-height: 1;
     color: var(--c-accent);
-    mix-blend-mode: normal;
 }
 .header__logo-text {
     font-family: var(--f-en);
@@ -108,25 +111,56 @@ sub { font-size: 0.7em; }
     letter-spacing: 0.18em;
     line-height: 1;
 }
-.menu-toggle {
+
+/* Desktop nav — 横並び */
+.header-nav__list {
     display: flex;
     align-items: center;
-    gap: 0.8rem;
-    color: inherit;
+    gap: clamp(1.1rem, 2vw, 2.3rem);
 }
-.menu-toggle__label {
-    font-family: var(--f-en);
-    font-style: italic;
-    font-size: 0.9rem;
-    letter-spacing: 0.3em;
+.header-nav__link {
+    position: relative;
+    display: inline-block;
+    padding: 0.4rem 0;
+    font-family: var(--f-jp-serif);
+    font-weight: 500;
+    font-size: 0.88rem;
+    letter-spacing: 0.1em;
+    line-height: 1;
+    color: var(--c-ink-soft);
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+.header-nav__link::after {
+    content: '';
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 1px;
+    background: var(--c-accent);
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.35s var(--ease);
+}
+.header-nav__link:hover { color: var(--c-ink); }
+.header-nav__link:hover::after { transform: scaleX(1); }
+.header-nav__link[aria-current="page"] { color: var(--c-accent); }
+.header-nav__link[aria-current="page"]::after { transform: scaleX(1); }
+
+/* Mobile menu toggle（デスクトップでは非表示） */
+.menu-toggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-right: -8px;
+    color: var(--c-ink);
 }
 .menu-toggle__icon {
     display: flex;
     flex-direction: column;
-    gap: 4px;
-    width: 26px;
-    height: 18px;
-    justify-content: center;
+    gap: 5px;
+    width: 24px;
 }
 .menu-toggle__icon span {
     display: block;
@@ -135,62 +169,64 @@ sub { font-size: 0.7em; }
     transition: transform 0.3s ease, opacity 0.3s ease;
 }
 .menu-toggle[aria-expanded="true"] .menu-toggle__icon span:nth-child(1) {
-    transform: translateY(5px) rotate(45deg);
+    transform: translateY(6px) rotate(45deg);
 }
 .menu-toggle[aria-expanded="true"] .menu-toggle__icon span:nth-child(2) {
     opacity: 0;
 }
 .menu-toggle[aria-expanded="true"] .menu-toggle__icon span:nth-child(3) {
-    transform: translateY(-5px) rotate(-45deg);
+    transform: translateY(-6px) rotate(-45deg);
 }
 
-/* Overlay nav */
-.overlay-nav {
-    position: fixed;
-    inset: 0;
-    background: var(--c-ink);
-    color: var(--c-paper);
-    z-index: 90;
+/* Mobile dropdown nav — 白背景・リスト表示・タップで即遷移 */
+.mobile-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0; right: 0;
+    background: var(--c-paper);
+    border-bottom: 1px solid var(--c-line);
+    box-shadow: 0 18px 40px rgba(22, 20, 15, 0.10);
     opacity: 0;
+    transform: translateY(-8px);
     visibility: hidden;
-    transition: opacity 0.6s var(--ease), visibility 0.6s ease;
+    transition: opacity 0.3s ease, transform 0.3s var(--ease), visibility 0.3s ease;
 }
-.overlay-nav.is-open {
+.mobile-nav.is-open {
     opacity: 1;
+    transform: translateY(0);
     visibility: visible;
 }
-.overlay-nav__inner {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 100%;
-    padding: var(--pad-x);
+.mobile-nav__list {
+    padding: 0.4rem var(--pad-x) 1rem;
 }
-.overlay-nav__list {
-    display: flex;
-    flex-direction: column;
-    gap: clamp(1.5rem, 3vw, 2.5rem);
+.mobile-nav__list li + li {
+    border-top: 1px solid var(--c-line-soft);
 }
-.overlay-nav__link {
+.mobile-nav__link {
     display: flex;
     align-items: baseline;
-    gap: 2rem;
-    color: var(--c-paper);
-    transition: opacity 0.3s ease;
+    gap: 1rem;
+    padding: 0.95rem 0.2rem;
+    font-family: var(--f-jp-serif);
+    font-weight: 500;
+    font-size: 1rem;
+    letter-spacing: 0.1em;
+    color: var(--c-ink);
 }
-.overlay-nav__link:hover { opacity: 0.6; }
-.overlay-nav__num {
+.mobile-nav__num {
     font-family: var(--f-en);
     font-style: italic;
-    font-size: clamp(1rem, 1.4vw, 1.3rem);
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
     color: var(--c-accent);
 }
-.overlay-nav__txt {
-    font-family: var(--f-jp-serif);
-    font-size: clamp(2rem, 4vw, 3.5rem);
-    font-weight: 400;
-    letter-spacing: 0.1em;
-    line-height: 1.2;
+.mobile-nav__link[aria-current="page"] { color: var(--c-accent); }
+
+@media (max-width: 960px) {
+    .header-nav { display: none; }
+    .menu-toggle { display: flex; }
+    .mobile-nav { display: block; }
 }
 
 /* ============================================================

@@ -513,11 +513,11 @@
 
 /* ============================================================
    V6.1 — マルチページ分割 追加スタイル
-   - overlay-nav 現在ページハイライト
    - PAGE-HERO（下層ページ共通ヘッダー）
    - DIR-GRID（トップ: 各ページへの導線カード）
    - NEWS-PREVIEW（トップ: 最新お知らせ抜粋）
    - PARTNER-BAND（トップ: 連携機関 簡易帯）
+   ※ 現在ページハイライトは style.css の .header-nav / .mobile-nav 側で定義
    ============================================================ */
 
 /* 汎用: 広幅インナー ／ もっと見るリンク */
@@ -542,14 +542,6 @@
     transition: opacity 0.3s ease;
 }
 .more-link:hover { opacity: 0.6; }
-
-/* overlay-nav — 現在ページハイライト */
-.overlay-nav__link[aria-current="page"] .overlay-nav__txt {
-    color: var(--c-accent);
-    border-bottom: 1px solid var(--c-accent);
-    padding-bottom: 0.08em;
-}
-.overlay-nav__link[aria-current="page"]:hover { opacity: 1; }
 
 /* PAGE-HERO — 下層ページ共通ヘッダー */
 .page-hero {

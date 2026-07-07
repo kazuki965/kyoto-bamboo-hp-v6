@@ -14,9 +14,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400;500;600;700&family=Noto+Sans+JP:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/style.css?v=4">
     <link rel="stylesheet" href="css/style-extra.css?v=1">
-    <link rel="stylesheet" href="css/style-v6-add.css?v=2">
+    <link rel="stylesheet" href="css/style-v6-add.css?v=3">
 </head>
 <body>
 
@@ -26,24 +26,31 @@
                 <span class="header__logo-mark">京</span>
                 <span class="header__logo-text">KYOTO BAMBOO</span>
             </a>
-            <button class="menu-toggle" aria-label="メニュー" aria-expanded="false">
-                <span class="menu-toggle__label">MENU</span>
+            <nav class="header-nav" aria-label="主要ナビゲーション">
+                <ul class="header-nav__list">
+                    <li><a href="index.html" class="header-nav__link">トップ</a></li>
+                    <li><a href="about.html" class="header-nav__link">京都の竹について</a></li>
+                    <li><a href="certification.html" class="header-nav__link">認証制度</a></li>
+                    <li><a href="apply.html" class="header-nav__link" aria-current="page">申請案内</a></li>
+                    <li><a href="activity.html" class="header-nav__link">実績・活動</a></li>
+                    <li><a href="council.html" class="header-nav__link">協議会について</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-nav">
                 <span class="menu-toggle__icon">
                     <span></span><span></span><span></span>
                 </span>
             </button>
         </div>
-        <nav class="overlay-nav" aria-label="主要ナビゲーション">
-            <div class="overlay-nav__inner">
-                <ul class="overlay-nav__list">
-                    <li><a href="index.html" class="overlay-nav__link"><span class="overlay-nav__num">01</span><span class="overlay-nav__txt">トップ</span></a></li>
-                    <li><a href="about.html" class="overlay-nav__link"><span class="overlay-nav__num">02</span><span class="overlay-nav__txt">京都の竹について</span></a></li>
-                    <li><a href="certification.html" class="overlay-nav__link"><span class="overlay-nav__num">03</span><span class="overlay-nav__txt">認証制度</span></a></li>
-                    <li><a href="apply.html" class="overlay-nav__link" aria-current="page"><span class="overlay-nav__num">04</span><span class="overlay-nav__txt">申請案内</span></a></li>
-                    <li><a href="activity.html" class="overlay-nav__link"><span class="overlay-nav__num">05</span><span class="overlay-nav__txt">実績・活動</span></a></li>
-                    <li><a href="council.html" class="overlay-nav__link"><span class="overlay-nav__num">06</span><span class="overlay-nav__txt">協議会について</span></a></li>
-                </ul>
-            </div>
+        <nav id="mobile-nav" class="mobile-nav" aria-label="モバイルナビゲーション">
+            <ul class="mobile-nav__list">
+                <li><a href="index.html" class="mobile-nav__link"><span class="mobile-nav__num">01</span>トップ</a></li>
+                <li><a href="about.html" class="mobile-nav__link"><span class="mobile-nav__num">02</span>京都の竹について</a></li>
+                <li><a href="certification.html" class="mobile-nav__link"><span class="mobile-nav__num">03</span>認証制度</a></li>
+                <li><a href="apply.html" class="mobile-nav__link" aria-current="page"><span class="mobile-nav__num">04</span>申請案内</a></li>
+                <li><a href="activity.html" class="mobile-nav__link"><span class="mobile-nav__num">05</span>実績・活動</a></li>
+                <li><a href="council.html" class="mobile-nav__link"><span class="mobile-nav__num">06</span>協議会について</a></li>
+            </ul>
         </nav>
     </header>
 
@@ -295,6 +302,6 @@
         </div>
     </footer>
 
-    <script src="js/script.js" defer></script>
+    <script src="js/script.js?v=3" defer></script>
 </body>
 </html>
