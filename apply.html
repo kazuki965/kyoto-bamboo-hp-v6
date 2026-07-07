@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>申請案内 ｜ KYOTO BAMBOO ／ 京の竹活用推進協議会</title>
+    <meta name="description" content="京の竹活用推進協議会 — 京都の竹の付加価値向上とブランド化、機能性の科学的評価、自然環境や景観の保全再生、竹業界の持続可能な経済循環の確立を目指す。">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400;500;600;700&family=Noto+Sans+JP:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/style-extra.css?v=1">
+    <link rel="stylesheet" href="css/style-v6-add.css?v=2">
+</head>
+<body>
+
+    <header id="site-header" class="header">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo">
+                <span class="header__logo-mark">京</span>
+                <span class="header__logo-text">KYOTO BAMBOO</span>
+            </a>
+            <button class="menu-toggle" aria-label="メニュー" aria-expanded="false">
+                <span class="menu-toggle__label">MENU</span>
+                <span class="menu-toggle__icon">
+                    <span></span><span></span><span></span>
+                </span>
+            </button>
+        </div>
+        <nav class="overlay-nav" aria-label="主要ナビゲーション">
+            <div class="overlay-nav__inner">
+                <ul class="overlay-nav__list">
+                    <li><a href="index.html" class="overlay-nav__link"><span class="overlay-nav__num">01</span><span class="overlay-nav__txt">トップ</span></a></li>
+                    <li><a href="about.html" class="overlay-nav__link"><span class="overlay-nav__num">02</span><span class="overlay-nav__txt">京都の竹について</span></a></li>
+                    <li><a href="certification.html" class="overlay-nav__link"><span class="overlay-nav__num">03</span><span class="overlay-nav__txt">認証制度</span></a></li>
+                    <li><a href="apply.html" class="overlay-nav__link" aria-current="page"><span class="overlay-nav__num">04</span><span class="overlay-nav__txt">申請案内</span></a></li>
+                    <li><a href="activity.html" class="overlay-nav__link"><span class="overlay-nav__num">05</span><span class="overlay-nav__txt">実績・活動</span></a></li>
+                    <li><a href="council.html" class="overlay-nav__link"><span class="overlay-nav__num">06</span><span class="overlay-nav__txt">協議会について</span></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ============ PAGE HERO ============ -->
+        <section class="page-hero">
+            <div class="page-hero__inner reveal">
+                <nav class="page-hero__crumb" aria-label="トップへ戻る">
+                    <a href="index.html"><span class="page-hero__crumb-arrow" aria-hidden="true">←</span>トップへ戻る ／ Back to Top</a>
+                </nav>
+                <h1 class="page-hero__title">申請案内</h1>
+                <p class="page-hero__en">Application Guide</p>
+                <p class="page-hero__lede">認証申請の入口、認証取得のメリット、よくあるご質問。</p>
+            </div>
+        </section>
+
+        <!-- ============ APPLY — 認証申請の入口 ============ -->
+        <section id="apply" class="chapter chapter--center chapter--alt">
+            <div class="chapter__inner-narrow">
+                <header class="chapter__head-center reveal">
+                    <p class="chapter__index">— Apply</p>
+                    <h2 class="chapter__title">認証申請の入口</h2>
+                    <p class="chapter__title-en">Application Entry</p>
+                    <p class="chapter__lede chapter__lede--center">
+                        制度施行後、こちらから直接申請いただけるようになります。<br>
+                        現在は受付前の準備期間です。
+                    </p>
+                </header>
+
+                <div class="apply-form reveal" aria-label="申請フォーム プレビュー">
+                    <div class="apply-form__row">
+                        <label class="apply-form__label" for="apply-org">事業者名 ／ Organization</label>
+                        <input class="apply-form__input" id="apply-org" type="text" placeholder="株式会社 〇〇" disabled>
+                    </div>
+                    <div class="apply-form__row">
+                        <label class="apply-form__label" for="apply-contact">担当者氏名 ／ Contact Person</label>
+                        <input class="apply-form__input" id="apply-contact" type="text" placeholder="山田 太郎" disabled>
+                    </div>
+                    <div class="apply-form__row">
+                        <label class="apply-form__label" for="apply-email">メールアドレス ／ Email</label>
+                        <input class="apply-form__input" id="apply-email" type="email" placeholder="taro@example.com" disabled>
+                    </div>
+                    <div class="apply-form__row">
+                        <label class="apply-form__label" for="apply-type">申請種別 ／ Certification Type</label>
+                        <select class="apply-form__input" id="apply-type" disabled>
+                            <option>選択してください</option>
+                            <option>PREMIUM ／ プレミアム（管理竹林由来）</option>
+                            <option>ECO ／ エコ（放置竹林由来）</option>
+                        </select>
+                    </div>
+                    <button class="apply-form__cta" type="button" onclick="alert('申請フォームは準備中です。お問合せフォームからお気軽にご連絡ください。');">
+                        <span>申請フォーム（準備中）</span>
+                        <span class="apply-form__cta-arrow">→</span>
+                    </button>
+                    <p class="apply-form__note">
+                        ※ こちらは入力イメージです。フォームは制度施行に合わせて有効化します。お急ぎの方は <a href="council.html#contact">お問い合わせ</a> よりご連絡ください。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CHAPTER 04 - BENEFITS ============ -->
+        <section id="benefits" class="chapter chapter--media-left chapter--alt">
+            <div class="chapter__inner">
+                <div class="chapter__media reveal">
+                    <figure class="chapter__figure">
+                        <img src="assets/benefits_products.png" alt="認証された京都の竹工芸品" loading="lazy">
+                        <figcaption>Certified Products ／ 認証された竹製品</figcaption>
+                    </figure>
+                </div>
+                <div class="chapter__body reveal">
+                    <p class="chapter__index">— Chapter 04</p>
+                    <h2 class="chapter__title">認証取得のメリット</h2>
+                    <p class="chapter__title-en">Benefits for Certified Companies</p>
+                    <div class="chapter__text">
+                        <p class="chapter__lede">
+                            京の竹認証制度を取得した竹加工事業者・竹製品メーカーには、京都の竹というブランド価値を活かしたビジネス展開の選択肢が広がる。
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="benefit-list-wrap">
+                <ol class="benefit-list">
+                    <li class="benefit-line reveal">
+                        <p class="benefit-line__num">i.</p>
+                        <div class="benefit-line__body">
+                            <h3 class="benefit-line__title">京の竹ブランド・認証マークの使用権</h3>
+                            <p>認証された原竹・製品に、京の竹認証マーク（ラベル・シール）を貼付・表示できる権利。商品パッケージ・カタログ・公式WEBサイト等での使用を通じ、「京都の竹」というストーリーで価格競争から脱却する基盤を獲得します。</p>
+                        </div>
+                    </li>
+                    <li class="benefit-line reveal">
+                        <p class="benefit-line__num">ii.</p>
+                        <div class="benefit-line__body">
+                            <h3 class="benefit-line__title">科学的エビデンスの活用</h3>
+                            <p>研究機関との共同研究による物性データ（硬さ・割裂性・耐久性・柔軟性等）を、商品訴求の根拠としてご活用いただけます。職人の経験則だけでなく、研究機関による客観的な裏づけを商品価値に結びつけます。</p>
+                        </div>
+                    </li>
+                    <li class="benefit-line reveal">
+                        <p class="benefit-line__num">iii.</p>
+                        <div class="benefit-line__body">
+                            <h3 class="benefit-line__title">出所証明・トレーサビリティ</h3>
+                            <p>原竹認証（Stage 01）と製品認証（Stage 02）の二段構造により、伐採地から最終製品までの出所と整備実績が一貫して保証されます。ハイブランド・伝統工芸・建築用途など、品質と由来の説明責任が求められる取引で、信頼性の高い供給者として選ばれる基盤となります。</p>
+                        </div>
+                    </li>
+                    <li class="benefit-line reveal">
+                        <p class="benefit-line__num">iv.</p>
+                        <div class="benefit-line__body">
+                            <h3 class="benefit-line__title">受賞取組・公的表彰との連動</h3>
+                            <p>3年間継続して取り組まれた認証製品は、第三フェーズの受賞取組（竹版ウッドデザイン賞のイメージ）の対象となります。京都府知事賞・京都市長賞などの公的表彰との連動も視野に、業界内外での認知獲得を後押しします。</p>
+                        </div>
+                    </li>
+                    <li class="benefit-line reveal">
+                        <p class="benefit-line__num">v.</p>
+                        <div class="benefit-line__body">
+                            <h3 class="benefit-line__title">メディア露出と発信機会</h3>
+                            <p>協議会の対外発信・プレスリリース・取材機会を通じ、認証事業者として個別の露出機会を獲得できます。「京都の竹」をめぐる業界全体の物語の中で、自社の取り組みを発信する場が広がります。</p>
+                        </div>
+                    </li>
+                    <li class="benefit-line reveal">
+                        <p class="benefit-line__num">vi.</p>
+                        <div class="benefit-line__body">
+                            <h3 class="benefit-line__title">業界ネットワークへのアクセス</h3>
+                            <p>京都府・京都市・大学・産業界が参画する協議会のもとで、原料供給者・加工事業者・利活用事業者の交流と協業の場を提供します。京都の竹をめぐる事業者同士の連携機会を通じて、新たなビジネスの芽を育てます。</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============ FAQ — よくあるご質問 ============ -->
+        <section id="faq" class="chapter chapter--center chapter--alt">
+            <div class="chapter__inner-narrow">
+                <header class="chapter__head-center reveal">
+                    <p class="chapter__index">— FAQ</p>
+                    <h2 class="chapter__title">よくあるご質問</h2>
+                    <p class="chapter__title-en">Frequently Asked Questions</p>
+                    <p class="chapter__lede chapter__lede--center">
+                        制度の枠組みや運用に関する主要な論点を整理しました。<br>
+                        詳細は事務局までお問い合わせください。
+                    </p>
+                </header>
+
+                <div class="faq-list reveal">
+                    <details class="faq-item">
+                        <summary class="faq-item__q">
+                            <span class="faq-item__num">Q1</span>
+                            <span class="faq-item__qtext">申請に必要なものは？</span>
+                            <span class="faq-item__mark" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-item__a">
+                            <p>申請主体（事業者）の基本情報、対象竹林の所在地と整備実績、伐採・搬出のプロセス記録（原竹認証の場合）、製品の品質・用途・製造工程の記録（製品認証の場合）等を予定しています。詳細な必要書類および申請様式は、令和7年度の制度施行に合わせて本サイトの「制度文書・申請様式」セクションで順次公開します。</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-item__q">
+                            <span class="faq-item__num">Q2</span>
+                            <span class="faq-item__qtext">他県産の竹も対象になりますか？</span>
+                            <span class="faq-item__mark" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-item__a">
+                            <p>本制度は「京の竹」の付加価値向上を目的としているため、原竹認証（Stage 01）は <strong>京都府内産</strong> の竹を対象とします。製品認証（Stage 02）についても、原則として認証原竹を主原料とする製品を対象とする方針です。他県産竹の取扱いについては、運用ガイドライン策定の中で継続協議中です。</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-item__q">
+                            <span class="faq-item__num">Q3</span>
+                            <span class="faq-item__qtext">認証はいつから受付開始ですか？</span>
+                            <span class="faq-item__mark" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-item__a">
+                            <p>第一フェーズの原竹認証（Stage 01）は <strong>令和7年度（2025年度）</strong> より運用開始予定です。第二フェーズの製品認証（Stage 02）は <strong>令和8年度（2026年度）</strong>〜、第三フェーズの受賞取組は <strong>令和9年度（2027年度）</strong>〜 を予定しています。正式な受付開始日は本サイトのお知らせにて告知します。</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-item__q">
+                            <span class="faq-item__num">Q4</span>
+                            <span class="faq-item__qtext">認証マークの表示ルールは？</span>
+                            <span class="faq-item__mark" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-item__a">
+                            <p>認証取得事業者は、認証対象となる原竹・製品およびそのパッケージ、カタログ、公式WEB等で認証マーク（ラベル・シール）を使用できます。デザイン規約、表示位置、表示の可否、使用許諾の手続は、Layer 03「標章使用規程」に定めます。対象外製品への流用や誤認を招く表示は禁止予定です。詳細は標章使用規程の公開に合わせてご案内します。</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-item__q">
+                            <span class="faq-item__num">Q5</span>
+                            <span class="faq-item__qtext">認証費用はいくらですか？</span>
+                            <span class="faq-item__mark" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-item__a">
+                            <p>第一フェーズ（原竹認証）は <strong>登録費 5万円 ／ シール 1本50円</strong> を予定しています。第二フェーズ（製品認証）は <strong>登録費 5万円</strong>、第三フェーズ（受賞取組）は <strong>応募・登録 各1万円</strong> を予定しています。費用構成は制度施行前のため、最終確定額は実施要綱の公開時にお知らせします。</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-item__q">
+                            <span class="faq-item__num">Q6</span>
+                            <span class="faq-item__qtext">認証の有効期間は？</span>
+                            <span class="faq-item__mark" aria-hidden="true">+</span>
+                        </summary>
+                        <div class="faq-item__a">
+                            <p>認証の有効期間および年次更新の仕組みについては、Layer 02「運用ガイドライン」にて定めます。京都府産木材認証制度（ウッドマイレージCO<sub>2</sub>京都の木認証）の運用を参考に、定期的な更新審査と継続的な品質確保の枠組みを設計中です。確定後にお知らせします。</p>
+                        </div>
+                    </details>
+                </div>
+
+                <p class="cert-note reveal">
+                    ※ 上記回答は制度施行前のため、最終確定情報ではありません。確定次第、本ページを更新します。
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <p class="footer__brand-mark">京</p>
+                <p class="footer__brand-en">KYOTO BAMBOO</p>
+                <p class="footer__brand-jp">京の竹活用推進協議会</p>
+            </div>
+            <div class="footer__meta">
+                <p>Kyoto, Japan ／ Est. 2026</p>
+                <p>© 2026 Kyoto Bamboo Council. All rights reserved.</p>
+            </div>
+        </div>
+        <div class="footer__sitemap">
+            <div class="footer__sitemap-inner">
+                <p class="footer__sitemap-label">— Sitemap</p>
+                <ul class="footer__sitemap-list">
+                    <li><a href="index.html">01 ／ トップ</a></li>
+                    <li><a href="about.html">02 ／ 京都の竹について</a></li>
+                    <li><a href="about.html#pillars">— 本制度の二本柱</a></li>
+                    <li><a href="certification.html">03 ／ 認証制度</a></li>
+                    <li><a href="certification.html#framework">— 制度文書の体系</a></li>
+                    <li><a href="certification.html#documents">— 制度文書・申請様式</a></li>
+                    <li><a href="apply.html">04 ／ 申請案内</a></li>
+                    <li><a href="apply.html#benefits">— 認証取得のメリット</a></li>
+                    <li><a href="apply.html#faq">— よくあるご質問</a></li>
+                    <li><a href="activity.html">05 ／ 実績・活動</a></li>
+                    <li><a href="activity.html#members">— 加盟事業者の実績</a></li>
+                    <li><a href="activity.html#news">— お知らせ</a></li>
+                    <li><a href="activity.html#press">— メディア掲載実績</a></li>
+                    <li><a href="council.html">06 ／ 協議会について</a></li>
+                    <li><a href="council.html#contact">— お問い合わせ</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>
