@@ -1,0 +1,55 @@
+{
+  "images": [
+    {
+      "id": "5oguG6eOYrk",
+      "source": "Unsplash",
+      "imageUrl": "https://images.unsplash.com/photo-1625904835711-fa25795530e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHw3fHxLeW90byUyMGJhbWJvbyUyMGZvcmVzdCUyMG1pc3R8ZW58MXwwfHx8MTc4NTgyMDg0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "brown trees in forest during daytime",
+      "width": 3000,
+      "height": 1996,
+      "color": "#26260c",
+      "photoUrl": "https://unsplash.com/photos/brown-trees-in-forest-during-daytime-5oguG6eOYrk?utm_source=kyoto_bamboo_council&utm_medium=referral",
+      "photographer": {
+        "name": "Atsushi Tsubokura",
+        "username": "tbyphoto",
+        "profileUrl": "https://unsplash.com/@tbyphoto?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      },
+      "attribution": "Photo by Atsushi Tsubokura on Unsplash",
+      "selectedAt": "2026-08-04T05:22:17.509923+00:00"
+    },
+    {
+      "id": "Q4ZIK52weRg",
+      "source": "Unsplash",
+      "imageUrl": "https://images.unsplash.com/photo-1716256541068-2b24565116c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHwxMXx8SmFwYW5lc2UlMjBiYW1ib28lMjBiYXNrZXQlMjBjcmFmdHxlbnwxfDB8fHwxNzg1ODIwOTgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "a close up of a woven basket on a table",
+      "width": 6000,
+      "height": 4000,
+      "color": "#40260c",
+      "photoUrl": "https://unsplash.com/photos/a-close-up-of-a-woven-basket-on-a-table-Q4ZIK52weRg?utm_source=kyoto_bamboo_council&utm_medium=referral",
+      "photographer": {
+        "name": "Sara Gomes",
+        "username": "criativoss",
+        "profileUrl": "https://unsplash.com/@criativoss?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      },
+      "attribution": "Photo by Sara Gomes on Unsplash",
+      "selectedAt": "2026-08-04T05:23:27.310211+00:00"
+    },
+    {
+      "id": "09kQUTP-o0c",
+      "source": "Unsplash",
+      "imageUrl": "https://images.unsplash.com/photo-1666693098731-a3f26299c66a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHw1fHxiYW1ib28lMjBtYXRlcmlhbCUyMHdvcmtzaG9wJTIwdG9vbHN8ZW58MXwwfHx8MTc4NTgyMTAxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "a group of wooden objects",
+      "width": 5184,
+      "height": 3456,
+      "color": "#8c5940",
+      "photoUrl": "https://unsplash.com/photos/a-group-of-wooden-objects-09kQUTP-o0c?utm_source=kyoto_bamboo_council&utm_medium=referral",
+      "photographer": {
+        "name": "Denise Jans",
+        "username": "dmjdenise",
+        "profileUrl": "https://unsplash.com/@dmjdenise?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      },
+      "attribution": "Photo by Denise Jans on Unsplash",
+      "selectedAt": "2026-08-04T05:25:02.984310+00:00"
+    }
+  ]
+}

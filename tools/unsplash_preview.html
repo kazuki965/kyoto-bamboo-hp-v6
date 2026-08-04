@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Unsplash Candidate Preview</title>
+    <style>
+        body { margin: 0; padding: 28px; background: #f2eee5; color: #241f1b; font-family: system-ui, sans-serif; }
+        h1 { margin: 0 0 8px; font-size: 24px; }
+        #query { margin: 0 0 24px; color: #6c625a; }
+        #grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+        article { overflow: hidden; background: #fff; border: 1px solid #d8d0c6; }
+        img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: #ddd; }
+        .meta { padding: 12px 14px 15px; }
+        .id { margin: 0 0 6px; color: #ad3140; font: 600 13px ui-monospace, monospace; }
+        .desc { min-height: 2.8em; margin: 0 0 10px; font-size: 14px; line-height: 1.4; }
+        a { color: #514941; font-size: 12px; }
+    </style>
+</head>
+<body>
+    <h1>Unsplash candidates</h1>
+    <p id="query">Loading…</p>
+    <main id="grid"></main>
+    <script>
+        const grid = document.querySelector('#grid');
+        const query = document.querySelector('#query');
+
+        function textElement(tag, className, text) {
+            const element = document.createElement(tag);
+            element.className = className;
+            element.textContent = text || '';
+            return element;
+        }
+
+        fetch('./.runtime/last-search.json', { cache: 'no-store' })
+            .then(response => {
+                if (!response.ok) throw new Error('Candidate data not found');
+                return response.json();
+            })
+            .then(data => {
+                query.textContent = `Query: ${data.query} ／ ${data.results.length} candidates`;
+                data.results.forEach(photo => {
+                    const card = document.createElement('article');
+                    const image = document.createElement('img');
+                    image.src = photo.urls.small;
+                    image.alt = photo.altDescription || photo.description || '';
+                    image.loading = 'lazy';
+
+                    const meta = document.createElement('div');
+                    meta.className = 'meta';
+                    meta.append(textElement('p', 'id', photo.id));
+                    meta.append(textElement('p', 'desc', image.alt));
+
+                    const credit = document.createElement('p');
+                    credit.append(document.createTextNode('Photo by '));
+                    const photographerLink = document.createElement('a');
+                    photographerLink.href = photo.photographer.profileUrl;
+                    photographerLink.target = '_blank';
+                    photographerLink.rel = 'noopener noreferrer';
+                    photographerLink.textContent = photo.photographer.name;
+                    credit.append(photographerLink, document.createTextNode(' on '));
+                    const unsplashLink = document.createElement('a');
+                    unsplashLink.href = photo.photoUrl;
+                    unsplashLink.target = '_blank';
+                    unsplashLink.rel = 'noopener noreferrer';
+                    unsplashLink.textContent = 'Unsplash';
+                    credit.append(unsplashLink);
+                    meta.append(credit);
+
+                    card.append(image, meta);
+                    grid.append(card);
+                });
+            })
+            .catch(error => {
+                query.textContent = error.message;
+            });
+    </script>
+</body>
+</html>

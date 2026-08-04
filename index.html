@@ -16,24 +16,22 @@
 
     <link rel="stylesheet" href="css/style.css?v=4">
     <link rel="stylesheet" href="css/style-extra.css?v=1">
-    <link rel="stylesheet" href="css/style-v6-add.css?v=3">
+    <link rel="stylesheet" href="css/style-v6-add.css?v=4">
 </head>
 <body>
 
     <header id="site-header" class="header">
         <div class="header__inner">
             <a href="index.html" class="header__logo">
-                <span class="header__logo-mark">京</span>
                 <span class="header__logo-text">KYOTO BAMBOO</span>
             </a>
             <nav class="header-nav" aria-label="主要ナビゲーション">
                 <ul class="header-nav__list">
                     <li><a href="index.html" class="header-nav__link" aria-current="page">トップ</a></li>
                     <li><a href="about.html" class="header-nav__link">京都の竹について</a></li>
-                    <li><a href="certification.html" class="header-nav__link">認証制度</a></li>
-                    <li><a href="apply.html" class="header-nav__link">申請案内</a></li>
-                    <li><a href="activity.html" class="header-nav__link">実績・活動</a></li>
-                    <li><a href="council.html" class="header-nav__link">協議会について</a></li>
+                    <li><a href="certification.html" class="header-nav__link">認証制度について</a></li>
+                    <li><a href="apply.html" class="header-nav__link">申請・ダウンロード</a></li>
+                    <li><a href="activity.html" class="header-nav__link">活動・お知らせ</a></li>
                 </ul>
             </nav>
             <button class="menu-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-nav">
@@ -46,10 +44,9 @@
             <ul class="mobile-nav__list">
                 <li><a href="index.html" class="mobile-nav__link" aria-current="page"><span class="mobile-nav__num">01</span>トップ</a></li>
                 <li><a href="about.html" class="mobile-nav__link"><span class="mobile-nav__num">02</span>京都の竹について</a></li>
-                <li><a href="certification.html" class="mobile-nav__link"><span class="mobile-nav__num">03</span>認証制度</a></li>
-                <li><a href="apply.html" class="mobile-nav__link"><span class="mobile-nav__num">04</span>申請案内</a></li>
-                <li><a href="activity.html" class="mobile-nav__link"><span class="mobile-nav__num">05</span>実績・活動</a></li>
-                <li><a href="council.html" class="mobile-nav__link"><span class="mobile-nav__num">06</span>協議会について</a></li>
+                <li><a href="certification.html" class="mobile-nav__link"><span class="mobile-nav__num">03</span>認証制度について</a></li>
+                <li><a href="apply.html" class="mobile-nav__link"><span class="mobile-nav__num">04</span>申請・ダウンロード</a></li>
+                <li><a href="activity.html" class="mobile-nav__link"><span class="mobile-nav__num">05</span>活動・お知らせ</a></li>
             </ul>
         </nav>
     </header>
@@ -78,13 +75,76 @@
             <div class="hero__corner hero__corner--bl">
                 <p>嵯峨野 ／ 大原野</p>
             </div>
-            <a href="#digest" class="hero__scroll" aria-label="次のセクションへ">
+            <a href="#news-digest" class="hero__scroll" aria-label="最新のお知らせへ">
                 <span>SCROLL</span>
             </a>
         </section>
 
+        <!-- ============ NEWS DIGEST — 最新お知らせ ============ -->
+        <section id="news-digest" class="chapter chapter--center chapter--mini chapter--alt">
+            <div class="chapter__inner-narrow">
+                <header class="chapter__head-center reveal">
+                    <p class="chapter__index">— News &amp; Notice</p>
+                    <h2 class="chapter__title chapter__title--small">最新のお知らせ</h2>
+                    <p class="chapter__title-en">Latest News</p>
+                </header>
+                <div class="news-preview reveal">
+                    <a class="news-preview__item" href="apply.html">
+                        <span class="news-preview__date">2026.08.04 ／ Preparation</span>
+                        <span class="news-preview__title">認証制度・申請資料ページの構成確認版を公開準備中です</span>
+                        <span class="news-preview__arrow" aria-hidden="true">→</span>
+                    </a>
+                </div>
+                <p class="more-link-wrap reveal"><a class="more-link" href="activity.html">View All — 活動・お知らせへ</a></p>
+            </div>
+        </section>
+
+        <!-- ============ COUNCIL OVERVIEW — 協議会について ============ -->
+        <section id="council-overview" class="chapter chapter--center">
+            <div class="chapter__inner-wide">
+                <header class="chapter__head-center reveal">
+                    <p class="chapter__index">— About the Council</p>
+                    <h2 class="chapter__title">協議会について</h2>
+                    <p class="chapter__title-en">Kyoto Bamboo Council</p>
+                    <p class="chapter__lede chapter__lede--center">京の竹活用推進協議会は、京都の竹の由来と管理を確かな形で伝え、竹林整備・地域産業・伝統文化が持続的につながる仕組みづくりを目指す組織です。</p>
+                </header>
+                <figure class="editorial-photo editorial-photo--wide reveal">
+                    <img src="https://images.unsplash.com/photo-1625904835711-fa25795530e8?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHw3fHxLeW90byUyMGJhbWJvbyUyMGZvcmVzdCUyMG1pc3R8ZW58MXwwfHx8MTc4NTgyMDg0Mnww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080" alt="竹林の小径（イメージ写真）" loading="lazy" decoding="async">
+                    <figcaption class="editorial-photo__credit">Photo by <a href="https://unsplash.com/@tbyphoto?utm_source=kyoto_bamboo_council&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">Atsushi Tsubokura</a> on <a href="https://unsplash.com/photos/brown-trees-in-forest-during-daytime-5oguG6eOYrk?utm_source=kyoto_bamboo_council&amp;utm_medium=referral" target="_blank" rel="noopener noreferrer">Unsplash</a></figcaption>
+                </figure>
+                <div class="path-grid reveal">
+                    <article class="path-card">
+                        <p class="path-card__num">TRUST</p>
+                        <h3 class="path-card__title">産地と管理の信頼性</h3>
+                        <p class="path-card__body">どこで育ち、誰が整備し、どのように流通した竹材かを確認できる制度を整えます。</p>
+                    </article>
+                    <article class="path-card">
+                        <p class="path-card__num">CIRCULATION</p>
+                        <h3 class="path-card__title">竹林整備と循環利用</h3>
+                        <p class="path-card__body">適切に整備された竹林から生まれる竹材の利用を広げ、整備が続く循環をつくります。</p>
+                    </article>
+                    <article class="path-card">
+                        <p class="path-card__num">FUTURE</p>
+                        <h3 class="path-card__title">京都の文化と産業を次へ</h3>
+                        <p class="path-card__body">工芸・建築・産業利用など、京都の竹が持つ文化的・経済的価値を次世代につなげます。</p>
+                    </article>
+                </div>
+                <div class="council-actions info-panel reveal">
+                    <h3 class="council-actions__title">主な取り組み</h3>
+                    <ul class="check-list">
+                        <li>事業体認定登録と竹材認証1型・2型の制度設計・運用</li>
+                        <li>申請様式、記録簿、規約、費用表などの制度文書の整備</li>
+                        <li>認証竹材の適正な管理・流通と利用促進</li>
+                        <li>竹に関わる事業者・行政・地域・専門家との連携</li>
+                    </ul>
+                </div>
+                <p class="council-operation reveal"><strong>運営体制</strong>　協議会（方針・重要事項） ／ 審査委員会（認定・認証審査） ／ 事務局（受付・運用）</p>
+                <p class="prototype-note reveal">※ 委員名、事務局名、問い合わせ先は、正式情報の確認後に掲載します。</p>
+            </div>
+        </section>
+
         <!-- ============ DIGEST — 各ページへの導線 ============ -->
-        <section id="digest" class="chapter chapter--center">
+        <section id="digest" class="chapter chapter--center chapter--alt">
             <div class="chapter__inner-wide">
                 <header class="chapter__head-center reveal">
                     <p class="chapter__index">— Contents</p>
@@ -101,62 +161,26 @@
                     </a>
                     <a class="dir-card" href="certification.html">
                         <p class="dir-card__num">03</p>
-                        <h3 class="dir-card__title">認証制度</h3>
+                        <h3 class="dir-card__title">認証制度について</h3>
                         <p class="dir-card__en">Certification System</p>
-                        <p class="dir-card__body">原竹認証と製品認証の二段構造で、原料段階と製品段階の双方でトレーサビリティを確保。評価軸・用途別区分・三段階フローと、制度を支える三層の文書体系・申請様式。</p>
+                        <p class="dir-card__body">事業体を認定登録した後、対象竹林について京都府産竹材認証1型・2型を申請する制度です。審査方法や認証後の記録・報告をご案内します。</p>
                         <p class="dir-card__more">詳しく見る<span class="dir-card__arrow" aria-hidden="true">→</span></p>
                     </a>
                     <a class="dir-card" href="apply.html">
                         <p class="dir-card__num">04</p>
-                        <h3 class="dir-card__title">申請案内</h3>
-                        <p class="dir-card__en">Application Guide</p>
-                        <p class="dir-card__body">認証申請の入口と、認証マークの使用権をはじめとする認証取得の6つのメリット、よくあるご質問。現在は受付前の準備期間です。</p>
+                        <h3 class="dir-card__title">申請・ダウンロード</h3>
+                        <p class="dir-card__en">Application &amp; Downloads</p>
+                        <p class="dir-card__body">申請の流れ、様式1〜9の内容、分別管理・出荷記録簿、規約・費用表の掲載状況をまとめています。現在は構成確認用の仮公開版です。</p>
                         <p class="dir-card__more">詳しく見る<span class="dir-card__arrow" aria-hidden="true">→</span></p>
                     </a>
                     <a class="dir-card" href="activity.html">
                         <p class="dir-card__num">05</p>
-                        <h3 class="dir-card__title">実績・活動</h3>
-                        <p class="dir-card__en">Achievements &amp; News</p>
-                        <p class="dir-card__body">数字で見る協議会、認証取得事業者による受賞・展開実績、連携機関、協議会からのお知らせ、メディア掲載実績をご覧いただけます。</p>
-                        <p class="dir-card__more">詳しく見る<span class="dir-card__arrow" aria-hidden="true">→</span></p>
-                    </a>
-                    <a class="dir-card" href="council.html">
-                        <p class="dir-card__num">06</p>
-                        <h3 class="dir-card__title">協議会について</h3>
-                        <p class="dir-card__en">The Council</p>
-                        <p class="dir-card__body">協議会は認証を行う主体として自らは直接の商売を行わず、認証料および認証マーク使用料を主たる運営財源とする。委員会メンバー・運営体制・お問い合わせ。</p>
+                        <h3 class="dir-card__title">活動・お知らせ</h3>
+                        <p class="dir-card__en">Activities &amp; News</p>
+                        <p class="dir-card__body">協議会の活動や制度準備の進捗を掲載します。正式な実績・認証件数等は、運用開始後に確認できた情報から順次公開します。</p>
                         <p class="dir-card__more">詳しく見る<span class="dir-card__arrow" aria-hidden="true">→</span></p>
                     </a>
                 </div>
-            </div>
-        </section>
-
-        <!-- ============ NEWS DIGEST — 最新お知らせ ============ -->
-        <section id="news-digest" class="chapter chapter--center chapter--alt">
-            <div class="chapter__inner-narrow">
-                <header class="chapter__head-center reveal">
-                    <p class="chapter__index">— News &amp; Notice</p>
-                    <h2 class="chapter__title chapter__title--small">最新のお知らせ</h2>
-                    <p class="chapter__title-en">Latest News</p>
-                </header>
-                <div class="news-preview reveal">
-                    <a class="news-preview__item" href="activity.html#news">
-                        <span class="news-preview__date">2026.05.15 ／ Council</span>
-                        <span class="news-preview__title">第1回 協議会会合 実施報告</span>
-                        <span class="news-preview__arrow" aria-hidden="true">→</span>
-                    </a>
-                    <a class="news-preview__item" href="activity.html#news">
-                        <span class="news-preview__date">2026.04.20 ／ Ceremony</span>
-                        <span class="news-preview__title">京の竹認証制度 キックオフ式典開催</span>
-                        <span class="news-preview__arrow" aria-hidden="true">→</span>
-                    </a>
-                    <a class="news-preview__item" href="activity.html#news">
-                        <span class="news-preview__date">2026.03.10 ／ Research</span>
-                        <span class="news-preview__title">〇〇大学との共同研究を開始</span>
-                        <span class="news-preview__arrow" aria-hidden="true">→</span>
-                    </a>
-                </div>
-                <p class="more-link-wrap reveal"><a class="more-link" href="activity.html#news">View All — お知らせ一覧へ</a></p>
             </div>
         </section>
 
@@ -168,17 +192,11 @@
                     <h2 class="chapter__title chapter__title--small">連携機関</h2>
                     <p class="chapter__title-en">Partner Organizations</p>
                 </header>
-                <ul class="partner-band reveal">
-                    <li class="partner-band__name">京都府</li>
-                    <li class="partner-band__name">京都市</li>
-                    <li class="partner-band__name">〇〇大学 研究室</li>
-                    <li class="partner-band__name">京都府産業振興センター</li>
-                    <li class="partner-band__name">京都商工会議所</li>
-                    <li class="partner-band__name">全国竹産業連合会</li>
-                    <li class="partner-band__name">NPO法人 竹の文化普及協会</li>
-                    <li class="partner-band__name">京都工芸繊維大学</li>
-                </ul>
-                <p class="more-link-wrap reveal"><a class="more-link" href="activity.html#partners">More — 連携機関の詳細へ</a></p>
+                <div class="placeholder-panel reveal">
+                    <p class="placeholder-panel__label">PREPARING</p>
+                    <h3>掲載内容を確認中です</h3>
+                    <p>協議会の参画機関・連携機関は、正式名称と掲載範囲を確認したうえで公開します。</p>
+                </div>
             </div>
         </section>
 
@@ -187,7 +205,6 @@
     <footer class="footer">
         <div class="footer__inner">
             <div class="footer__brand">
-                <p class="footer__brand-mark">京</p>
                 <p class="footer__brand-en">KYOTO BAMBOO</p>
                 <p class="footer__brand-jp">京の竹活用推進協議会</p>
             </div>
@@ -202,19 +219,14 @@
                 <ul class="footer__sitemap-list">
                     <li><a href="index.html">01 ／ トップ</a></li>
                     <li><a href="about.html">02 ／ 京都の竹について</a></li>
-                    <li><a href="about.html#pillars">— 本制度の二本柱</a></li>
-                    <li><a href="certification.html">03 ／ 認証制度</a></li>
-                    <li><a href="certification.html#framework">— 制度文書の体系</a></li>
-                    <li><a href="certification.html#documents">— 制度文書・申請様式</a></li>
-                    <li><a href="apply.html">04 ／ 申請案内</a></li>
-                    <li><a href="apply.html#benefits">— 認証取得のメリット</a></li>
+                    <li><a href="index.html#council-overview">— 協議会について</a></li>
+                    <li><a href="certification.html">03 ／ 認証制度について</a></li>
+                    <li><a href="certification.html#overview">— 制度の全体像</a></li>
+                    <li><a href="certification.html#types">— 竹材認証1型・2型</a></li>
+                    <li><a href="apply.html">04 ／ 申請・ダウンロード</a></li>
+                    <li><a href="apply.html#downloads">— 各種資料</a></li>
                     <li><a href="apply.html#faq">— よくあるご質問</a></li>
-                    <li><a href="activity.html">05 ／ 実績・活動</a></li>
-                    <li><a href="activity.html#members">— 加盟事業者の実績</a></li>
-                    <li><a href="activity.html#news">— お知らせ</a></li>
-                    <li><a href="activity.html#press">— メディア掲載実績</a></li>
-                    <li><a href="council.html">06 ／ 協議会について</a></li>
-                    <li><a href="council.html#contact">— お問い合わせ</a></li>
+                    <li><a href="activity.html">05 ／ 活動・お知らせ</a></li>
                 </ul>
             </div>
         </div>

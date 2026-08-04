@@ -1,0 +1,11 @@
+# Unsplash API credentials and runtime data
+.env
+*.env
+!.env.example
+tools/.runtime/
+data/unsplash-candidates*.json
+
+# Python test/runtime files
+__pycache__/
+*.py[cod]
+.pytest_cache/
