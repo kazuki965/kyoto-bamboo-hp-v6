@@ -18,21 +18,123 @@
       "selectedAt": "2026-08-04T05:22:17.509923+00:00"
     },
     {
-      "id": "Q4ZIK52weRg",
+      "id": "_txscf17b8g",
       "source": "Unsplash",
-      "imageUrl": "https://images.unsplash.com/photo-1716256541068-2b24565116c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHwxMXx8SmFwYW5lc2UlMjBiYW1ib28lMjBiYXNrZXQlMjBjcmFmdHxlbnwxfDB8fHwxNzg1ODIwOTgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "alt": "a close up of a woven basket on a table",
+      "imageUrl": "https://images.unsplash.com/photo-1773751274787-381407c632f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHwxfHxLeW90byUyMGdvdmVybm1lbnQlMjBidWlsZGluZ3xlbnwxfDB8fHwxNzg2MDI0NzU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "Historic building with trees and cloudy sky",
       "width": 6000,
       "height": 4000,
-      "color": "#40260c",
-      "photoUrl": "https://unsplash.com/photos/a-close-up-of-a-woven-basket-on-a-table-Q4ZIK52weRg?utm_source=kyoto_bamboo_council&utm_medium=referral",
+      "color": "#c0c0c0",
+      "photoUrl": "https://unsplash.com/photos/historic-building-with-trees-and-cloudy-sky-_txscf17b8g?utm_source=kyoto_bamboo_council&utm_medium=referral",
       "photographer": {
-        "name": "Sara Gomes",
-        "username": "criativoss",
-        "profileUrl": "https://unsplash.com/@criativoss?utm_source=kyoto_bamboo_council&utm_medium=referral"
+        "name": "Ryuta",
+        "username": "srtgraphy",
+        "profileUrl": "https://unsplash.com/@srtgraphy?utm_source=kyoto_bamboo_council&utm_medium=referral"
       },
-      "attribution": "Photo by Sara Gomes on Unsplash",
-      "selectedAt": "2026-08-04T05:23:27.310211+00:00"
+      "attribution": "Photo by Ryuta on Unsplash",
+      "selectedAt": "2026-08-06T13:59:58.615552+00:00"
+    },
+    {
+      "id": "shsJnMCkvhY",
+      "source": "Unsplash",
+      "imageUrl": "https://images.unsplash.com/photo-1764874298962-ac0c84307fc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHw1fHxKYXBhbmVzZSUyMGF3YXJkJTIwY2VyZW1vbnklMjB0cm9waHl8ZW58MXwwfHx8MTc4NjAyNDgwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "Several clear statuettes stand in a row.",
+      "width": 6000,
+      "height": 4000,
+      "color": "#737373",
+      "photoUrl": "https://unsplash.com/photos/several-clear-statuettes-stand-in-a-row-shsJnMCkvhY?utm_source=kyoto_bamboo_council&utm_medium=referral",
+      "photographer": {
+        "name": "Wesley Tingey",
+        "username": "wesleyphotography",
+        "profileUrl": "https://unsplash.com/@wesleyphotography?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      },
+      "attribution": "Photo by Wesley Tingey on Unsplash",
+      "selectedAt": "2026-08-06T14:00:29.026288+00:00"
+    },
+    {
+      "id": "iSZ-3TOYWwA",
+      "source": "Unsplash",
+      "imageUrl": "https://images.unsplash.com/photo-1778628286888-1e59f30bded6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHw2fHxtb2Rlcm4lMjBiYW1ib28lMjBhcmNoaXRlY3R1cmUlMjBpbnRlcmlvciUyMEphcGFufGVufDF8MHx8fDE3ODYwMjQ4Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "Sunlit room with woven lamps, wooden furniture, and outdoor view.",
+      "width": 6000,
+      "height": 4000,
+      "color": "#260c0c",
+      "photoUrl": "https://unsplash.com/photos/sunlit-room-with-woven-lamps-wooden-furniture-and-outdoor-view-iSZ-3TOYWwA?utm_source=kyoto_bamboo_council&utm_medium=referral",
+      "photographer": {
+        "name": "Yanhao Fang",
+        "username": "alamanga",
+        "profileUrl": "https://unsplash.com/@alamanga?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      },
+      "attribution": "Photo by Yanhao Fang on Unsplash",
+      "selectedAt": "2026-08-06T14:00:50.704227+00:00"
+    },
+    {
+      "id": "_YZmLkUg_EI",
+      "source": "Unsplash",
+      "imageUrl": "https://images.unsplash.com/photo-1558299244-f4bb4dd735b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHwxfHxiYW1ib28lMjBtYXRlcmlhbCUyMHByb2R1Y3QlMjBkZXNpZ24lMjBzdHVkaW98ZW58MXwwfHx8MTc4NjAyNDg3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "brown bamboo planks",
+      "width": 6720,
+      "height": 4480,
+      "color": "#d9a659",
+      "photoUrl": "https://unsplash.com/photos/brown-bamboo-planks-_YZmLkUg_EI?utm_source=kyoto_bamboo_council&utm_medium=referral",
+      "photographer": {
+        "name": "Maksim Shutov",
+        "username": "maksimshutov",
+        "profileUrl": "https://unsplash.com/@maksimshutov?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      },
+      "attribution": "Photo by Maksim Shutov on Unsplash",
+      "selectedAt": "2026-08-06T14:01:23.790778+00:00"
+    },
+    {
+      "id": "9W2g_Krgr3k",
+      "source": "Unsplash",
+      "imageUrl": "https://images.unsplash.com/photo-1767529519191-7d2baa0785aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHw3fHxiYW1ib28lMjBhcnQlMjBleGhpYml0aW9uJTIwaW5zdGFsbGF0aW9ufGVufDF8MHx8fDE3ODYwMjQ4OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "Many decorative spheres hang in a bamboo forest installation.",
+      "width": 3898,
+      "height": 2594,
+      "color": "#737373",
+      "photoUrl": "https://unsplash.com/photos/many-decorative-spheres-hang-in-a-bamboo-forest-installation-9W2g_Krgr3k?utm_source=kyoto_bamboo_council&utm_medium=referral",
+      "photographer": {
+        "name": "Ashton Christiansen",
+        "username": "anatharax",
+        "profileUrl": "https://unsplash.com/@anatharax?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      },
+      "attribution": "Photo by Ashton Christiansen on Unsplash",
+      "selectedAt": "2026-08-06T14:01:46.575773+00:00"
+    },
+    {
+      "id": "1u0B0akEQx0",
+      "source": "Unsplash",
+      "imageUrl": "https://images.unsplash.com/photo-1511364033374-07ffa0c99c4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHw3fHxPaGFyYW5vJTIwS3lvdG8lMjBiYW1ib28lMjBmb3Jlc3R8ZW58MXwwfHx8MTc4NjAyNzczN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "empty pathway between bamboo trees",
+      "width": 4272,
+      "height": 2848,
+      "color": "#262626",
+      "photoUrl": "https://unsplash.com/photos/empty-pathway-between-bamboo-trees-1u0B0akEQx0?utm_source=kyoto_bamboo_council&utm_medium=referral",
+      "photographer": {
+        "name": "Matteo Ferrero",
+        "username": "thessd",
+        "profileUrl": "https://unsplash.com/@thessd?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      },
+      "attribution": "Photo by Matteo Ferrero on Unsplash",
+      "selectedAt": "2026-08-06T14:57:35.450481+00:00"
+    },
+    {
+      "id": "uGRcfe7UGs0",
+      "source": "Unsplash",
+      "imageUrl": "https://images.unsplash.com/photo-1777621434761-01b0cd95e8bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHwxfHxiYW1ib28lMjBwb2xlcyUyMHdhcmVob3VzZSUyMGJ1bmRsZXxlbnwxfDB8fHwxNzg2MDI3NjMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "alt": "A pile of cut bamboo stalks with open ends.",
+      "width": 6000,
+      "height": 4000,
+      "color": "#f3f3f3",
+      "photoUrl": "https://unsplash.com/photos/a-pile-of-cut-bamboo-stalks-with-open-ends-uGRcfe7UGs0?utm_source=kyoto_bamboo_council&utm_medium=referral",
+      "photographer": {
+        "name": "Lewis Yin",
+        "username": "lewisyin",
+        "profileUrl": "https://unsplash.com/@lewisyin?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      },
+      "attribution": "Photo by Lewis Yin on Unsplash",
+      "selectedAt": "2026-08-06T14:58:04.815280+00:00"
     }
   ]
 }

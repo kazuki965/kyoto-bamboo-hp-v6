@@ -14,9 +14,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400;500;600;700&family=Noto+Sans+JP:wght@200;300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/style.css?v=4">
+    <link rel="stylesheet" href="css/style.css?v=5">
     <link rel="stylesheet" href="css/style-extra.css?v=1">
     <link rel="stylesheet" href="css/style-v6-add.css?v=9">
+    <link rel="stylesheet" href="css/news.css?v=2">
 </head>
 <body>
 
@@ -29,7 +30,7 @@
                 <ul class="header-nav__list">
                     <li><a href="index.html" class="header-nav__link" aria-current="page">トップ</a></li>
                     <li><a href="about.html" class="header-nav__link">京都の竹について</a></li>
-                    <li><a href="certification.html" class="header-nav__link">認証制度について</a></li>
+                    <li><a href="certification.html?v=3" class="header-nav__link">認証制度について</a></li>
                     <li><a href="apply.html" class="header-nav__link">申請・ダウンロード</a></li>
                     <li><a href="activity.html" class="header-nav__link">活動・お知らせ</a></li>
                 </ul>
@@ -44,7 +45,7 @@
             <ul class="mobile-nav__list">
                 <li><a href="index.html" class="mobile-nav__link" aria-current="page"><span class="mobile-nav__num">01</span>トップ</a></li>
                 <li><a href="about.html" class="mobile-nav__link"><span class="mobile-nav__num">02</span>京都の竹について</a></li>
-                <li><a href="certification.html" class="mobile-nav__link"><span class="mobile-nav__num">03</span>認証制度について</a></li>
+                <li><a href="certification.html?v=3" class="mobile-nav__link"><span class="mobile-nav__num">03</span>認証制度について</a></li>
                 <li><a href="apply.html" class="mobile-nav__link"><span class="mobile-nav__num">04</span>申請・ダウンロード</a></li>
                 <li><a href="activity.html" class="mobile-nav__link"><span class="mobile-nav__num">05</span>活動・お知らせ</a></li>
             </ul>
@@ -72,6 +73,7 @@
                 <h1 class="hero__title">Building trust in Kyoto bamboo.</h1>
                 <p class="hero__sub">京都の竹を、使える信頼へ。</p>
             </div>
+            <img class="hero__council-logo" src="assets/kyoto-bamboo-council-logo.png" alt="京の竹認証制度ロゴ" width="679" height="943">
             <div class="hero__corner hero__corner--bl">
                 <p>嵯峨野 ／ 大原野</p>
             </div>
@@ -82,18 +84,15 @@
 
         <!-- ============ NEWS DIGEST — 最新お知らせ ============ -->
         <section id="news-digest" class="chapter chapter--center chapter--mini chapter--alt">
-            <div class="chapter__inner-narrow">
+            <div class="chapter__inner-wide">
                 <header class="chapter__head-center reveal">
                     <p class="chapter__index">— News &amp; Notice</p>
                     <h2 class="chapter__title chapter__title--small">最新のお知らせ</h2>
                     <p class="chapter__title-en">Latest News</p>
                 </header>
-                <div class="news-preview reveal">
-                    <a class="news-preview__item" href="apply.html">
-                        <span class="news-preview__date">2026.08.04 ／ Preparation</span>
-                        <span class="news-preview__title">認証制度・申請資料ページの構成確認版を公開準備中です</span>
-                        <span class="news-preview__arrow" aria-hidden="true">→</span>
-                    </a>
+                <div class="reveal" data-news-carousel>
+                    <p class="news-loading">サンプル記事を読み込んでいます。</p>
+                    <noscript><p class="news-error">サンプル記事を見るにはJavaScriptを有効にしてください。</p></noscript>
                 </div>
                 <p class="more-link-wrap reveal"><a class="more-link" href="activity.html">View All — 活動・お知らせへ</a></p>
             </div>
@@ -164,10 +163,14 @@
                         </article>
                     </div>
                 </div>
-                <div class="chapter__media reveal">
+                <div class="chapter__media pillar-media-stack reveal">
                     <figure class="chapter__figure">
                         <img src="assets/pillars_craft.png" alt="京都の竹工芸職人の手仕事" loading="lazy">
-                        <figcaption>Craftsmanship ／ 京都の竹工芸</figcaption>
+                        <figcaption>Generated image ／ 竹工芸のイメージ</figcaption>
+                    </figure>
+                    <figure class="chapter__figure">
+                        <img src="assets/pillars-science.png" alt="竹材の強度と含水率を測定する材料試験（生成イメージ）" loading="lazy" decoding="async">
+                        <figcaption>Generated image ／ 竹材の科学試験イメージ</figcaption>
                     </figure>
                 </div>
             </div>
@@ -189,7 +192,7 @@
                         <p class="dir-card__body">大原野・塚原の筍は全国一と評され、嵯峨野の竹林は日本三大美竹林に数えられる。京都の竹の文化的背景をご紹介します。</p>
                         <p class="dir-card__more">詳しく見る<span class="dir-card__arrow" aria-hidden="true">→</span></p>
                     </a>
-                    <a class="dir-card" href="certification.html">
+                    <a class="dir-card" href="certification.html?v=3">
                         <p class="dir-card__num">03</p>
                         <h3 class="dir-card__title">認証制度について</h3>
                         <p class="dir-card__en">Certification System</p>
@@ -256,7 +259,7 @@
                     <li><a href="index.html">トップ</a></li>
                     <li><a href="about.html">京都の竹について</a></li>
                     <li><a href="participate.html">参加を検討する</a></li>
-                    <li><a href="certification.html">認証制度について</a></li>
+                    <li><a href="certification.html?v=3">認証制度について</a></li>
                     <li><a href="apply.html">申請・ダウンロード</a></li>
                     <li><a href="activity.html">活動・お知らせ</a></li>
                 </ul>
@@ -265,5 +268,6 @@
     </footer>
 
     <script src="js/script.js?v=3" defer></script>
+    <script src="js/news.js?v=2" defer></script>
 </body>
 </html>

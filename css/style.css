@@ -336,6 +336,18 @@ sub { font-size: 0.7em; }
     letter-spacing: 0.4em;
     line-height: 1.8;
 }
+.hero__council-logo {
+    position: absolute;
+    left: 50%;
+    bottom: clamp(3.25rem, 6vh, 5rem);
+    z-index: 3;
+    width: clamp(3.25rem, 4.5vw, 4.75rem);
+    height: auto;
+    transform: translateX(-50%);
+    filter: brightness(0) invert(1);
+    opacity: 0.82;
+    pointer-events: none;
+}
 .hero__scroll {
     position: absolute;
     bottom: clamp(3rem, 5vh, 4.5rem);
@@ -432,6 +444,18 @@ sub { font-size: 0.7em; }
     font-size: 0.85rem;
     letter-spacing: 0.2em;
     color: var(--c-ink-mute);
+}
+.chapter__figure figcaption a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+}
+.pillar-media-stack {
+    display: grid;
+    gap: clamp(2rem, 4vw, 3rem);
+}
+.pillar-media-stack .chapter__figure img {
+    aspect-ratio: 4 / 3;
 }
 
 .chapter__body { }

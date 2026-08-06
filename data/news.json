@@ -1,0 +1,120 @@
+{
+  "sampleNotice": "この記事はウェブサイトの表示確認用サンプルです。実際の活動実績・受賞・採用・発表を示すものではありません。",
+  "articles": [
+    {
+      "id": "mayor-visit",
+      "date": "2026-08-06",
+      "category": "行政連携",
+      "title": "京都市長を表敬訪問し、協議会の取り組みを報告しました",
+      "summary": "協議会の目的や京都産竹材の活用構想を紹介する記事レイアウトのサンプルです。",
+      "body": [
+        "協議会の設立目的、認証制度の検討状況、竹林整備と竹材活用の循環づくりについて報告する想定の記事です。",
+        "今後の行政・地域との連携方針や、京都産竹材の利用促進に向けた意見交換の内容を掲載する想定です。"
+      ],
+      "isSample": true,
+      "featured": true,
+      "image": {
+        "id": "_txscf17b8g",
+        "src": "https://images.unsplash.com/photo-1773751274787-381407c632f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHwxfHxLeW90byUyMGdvdmVybm1lbnQlMjBidWlsZGluZ3xlbnwxfDB8fHwxNzg2MDI0NzU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "木々に囲まれた歴史的な建物（サンプル記事のイメージ写真）",
+        "width": 6000,
+        "height": 4000,
+        "photographer": "Ryuta",
+        "profileUrl": "https://unsplash.com/@srtgraphy?utm_source=kyoto_bamboo_council&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/historic-building-with-trees-and-cloudy-sky-_txscf17b8g?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      }
+    },
+    {
+      "id": "bamboo-product-award",
+      "date": "2026-08-05",
+      "category": "受賞",
+      "title": "加盟事業者の竹製品が〈○○賞〉を受賞しました",
+      "summary": "加盟事業者の製品と受賞内容を紹介する記事レイアウトのサンプルです。",
+      "body": [
+        "受賞した製品の特徴、京都産竹材の使い方、評価された点を紹介する想定の記事です。",
+        "事業者のコメントや製品開発の背景、今後の展開などを掲載する想定です。"
+      ],
+      "isSample": true,
+      "featured": true,
+      "image": {
+        "id": "shsJnMCkvhY",
+        "src": "https://images.unsplash.com/photo-1764874298962-ac0c84307fc0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHw1fHxKYXBhbmVzZSUyMGF3YXJkJTIwY2VyZW1vbnklMjB0cm9waHl8ZW58MXwwfHx8MTc4NjAyNDgwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "一列に並ぶ透明なトロフィー（サンプル記事のイメージ写真）",
+        "width": 6000,
+        "height": 4000,
+        "photographer": "Wesley Tingey",
+        "profileUrl": "https://unsplash.com/@wesleyphotography?utm_source=kyoto_bamboo_council&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/several-clear-statuettes-stand-in-a-row-shsJnMCkvhY?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      }
+    },
+    {
+      "id": "bamboo-material-adoption",
+      "date": "2026-08-04",
+      "category": "採用実績",
+      "title": "京都産竹材が〈施設・プロジェクト名〉に採用されました",
+      "summary": "施設やプロジェクトでの京都産竹材の採用事例を紹介する記事レイアウトのサンプルです。",
+      "body": [
+        "採用された竹材の種類、使用箇所、選定理由を紹介する想定の記事です。",
+        "設計者や利用者のコメント、産地・管理情報の確認方法などを掲載する想定です。"
+      ],
+      "isSample": true,
+      "featured": true,
+      "image": {
+        "id": "iSZ-3TOYWwA",
+        "src": "https://images.unsplash.com/photo-1778628286888-1e59f30bded6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHw2fHxtb2Rlcm4lMjBiYW1ib28lMjBhcmNoaXRlY3R1cmUlMjBpbnRlcmlvciUyMEphcGFufGVufDF8MHx8fDE3ODYwMjQ4Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "編み照明と木製家具のある室内（サンプル記事のイメージ写真）",
+        "width": 6000,
+        "height": 4000,
+        "photographer": "Yanhao Fang",
+        "profileUrl": "https://unsplash.com/@alamanga?utm_source=kyoto_bamboo_council&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/sunlit-room-with-woven-lamps-wooden-furniture-and-outdoor-view-iSZ-3TOYWwA?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      }
+    },
+    {
+      "id": "joint-product-development",
+      "date": "2026-08-03",
+      "category": "共同開発",
+      "title": "京都産竹を活用した新素材・新製品を共同開発しました",
+      "summary": "京都産竹を用いた素材・製品開発の過程を紹介する記事レイアウトのサンプルです。",
+      "body": [
+        "共同開発の目的、参加者の役割、試作した素材や製品の特徴を紹介する想定の記事です。",
+        "品質確認や用途検証の内容、今後の実用化に向けた予定などを掲載する想定です。"
+      ],
+      "isSample": true,
+      "featured": false,
+      "image": {
+        "id": "_YZmLkUg_EI",
+        "src": "https://images.unsplash.com/photo-1558299244-f4bb4dd735b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHwxfHxiYW1ib28lMjBtYXRlcmlhbCUyMHByb2R1Y3QlMjBkZXNpZ24lMjBzdHVkaW98ZW58MXwwfHx8MTc4NjAyNDg3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "並べられた竹材（サンプル記事のイメージ写真）",
+        "width": 6720,
+        "height": 4480,
+        "photographer": "Maksim Shutov",
+        "profileUrl": "https://unsplash.com/@maksimshutov?utm_source=kyoto_bamboo_council&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/brown-bamboo-planks-_YZmLkUg_EI?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      }
+    },
+    {
+      "id": "exhibition-presentation",
+      "date": "2026-08-02",
+      "category": "展示・発表",
+      "title": "〈展示会・発表会名〉で京都産竹材の活用事例を発表しました",
+      "summary": "展示会や発表会で紹介した内容をまとめる記事レイアウトのサンプルです。",
+      "body": [
+        "展示・発表のテーマ、紹介した竹材や製品、来場者へ伝えた内容を掲載する想定の記事です。",
+        "会場で寄せられた反応や、次の連携・活用につながる展望などを紹介する想定です。"
+      ],
+      "isSample": true,
+      "featured": false,
+      "image": {
+        "id": "9W2g_Krgr3k",
+        "src": "https://images.unsplash.com/photo-1767529519191-7d2baa0785aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NjA5NDN8MHwxfHNlYXJjaHw3fHxiYW1ib28lMjBhcnQlMjBleGhpYml0aW9uJTIwaW5zdGFsbGF0aW9ufGVufDF8MHx8fDE3ODYwMjQ4OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "alt": "竹林に装飾球が吊られた展示空間（サンプル記事のイメージ写真）",
+        "width": 3898,
+        "height": 2594,
+        "photographer": "Ashton Christiansen",
+        "profileUrl": "https://unsplash.com/@anatharax?utm_source=kyoto_bamboo_council&utm_medium=referral",
+        "photoUrl": "https://unsplash.com/photos/many-decorative-spheres-hang-in-a-bamboo-forest-installation-9W2g_Krgr3k?utm_source=kyoto_bamboo_council&utm_medium=referral"
+      }
+    }
+  ]
+}
