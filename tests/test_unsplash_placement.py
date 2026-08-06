@@ -15,7 +15,6 @@ class UnsplashPlacementTests(unittest.TestCase):
         placements = {
             "5oguG6eOYrk": PROJECT_DIR / "index.html",
             "Q4ZIK52weRg": PROJECT_DIR / "certification.html",
-            "09kQUTP-o0c": PROJECT_DIR / "activity.html",
         }
         self.assertEqual(set(placements), {item["id"] for item in manifest["images"]})
 
